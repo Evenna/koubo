@@ -1,0 +1,55 @@
+<!doctype html><html lang=zh><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>kme-demo · 详细分镜与样片</title><style>
+body{margin:0;background:#0D0E11;color:#F2EDE4;font:15px/1.65 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}a{color:#7FB2FF}
+.w{max-width:1100px;margin:0 auto;padding:32px 20px 80px}h1{font-size:28px;margin:0 0 6px}h2{font-size:20px;margin:34px 0 10px}.d2{color:rgba(242,237,228,.55);font-size:13px}
+.top{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}video{width:360px;max-width:100%;aspect-ratio:1080/1920;border-radius:10px;background:#000}.top>div{flex:1;min-width:280px}
+.lg{display:flex;gap:14px;align-items:center;margin:10px 0}.sw{width:14px;height:24px;border-radius:3px;flex:none}.tl{display:flex;height:16px;border-radius:3px;overflow:hidden;gap:1px;margin:8px 0}
+.box{background:rgba(242,237,228,.05);padding:14px 18px;border-radius:6px;margin-top:14px}
+table{width:100%;border-collapse:collapse;margin-top:10px}td{border-top:1px solid rgba(242,237,228,.12);padding:18px 10px;vertical-align:top}
+td.chh{font-weight:800;font-size:18px;color:#E9B44C;padding-top:30px}td.n{font:700 22px/1.3 monospace;width:70px}
+.strip{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}.strip figure{margin:0}.strip img{width:130px;border-radius:6px;cursor:pointer;display:block}.strip figcaption{font:11px monospace;color:rgba(242,237,228,.5);text-align:center;margin-top:3px}
+.mono{font-family:monospace;color:#E9B44C}.pl{font-size:12px;margin-left:8px}.vo{font-weight:700;font-size:18px;margin:8px 0 2px}ul{margin:0;padding-left:18px}
+dl{margin:10px 0 0;display:grid;grid-template-columns:110px 1fr;gap:6px 12px}dt{color:rgba(242,237,228,.5);font-size:13px}dd{margin:0;color:rgba(242,237,228,.88)}
+.tag{display:inline-block;border:1px solid;border-radius:20px;padding:0 10px;font-size:12px;font-weight:700}
+@media(max-width:760px){.strip img{width:72px}dl{grid-template-columns:1fr}}</style><div class=w>
+<h1>kme-demo</h1>
+<div class=d2>3 镜 · 0:10 · 1080×1920 25fps · FDE 暗色高级风 · 配乐 + 音效已混入 · 字幕已烧入</div>
+<div class=top><video id=v src="kme-demo.mp4" controls playsinline preload=metadata></video><div>
+<div class=box><b>源代码</b>：<a href="src/player.html">在线实时预览（直接跑源码，可拖进度）</a></div>
+<div class=box><b>声音</b>：配乐一首贯穿，按段落推拉（冷开场低铺 → 关键句前全停 → 金句抬起 → 结尾淡出）；音效 1 个打点，每个都能点开试听。<a href="src/audio/cue.tsv">完整音效打点表</a></div>
+<div class=box><b>怎么看</b>：每镜 <b>4 张关键帧图</b>（入场 / 1/3 / 2/3 / 出场前，点图跳到成片对应秒）、口播字数与语速、入/出转场，以及景别版式、关键帧动作、字卡、声音设计、音效打点、素材、拍摄注意。</div>
+</div></div>
+<h2>五种版式</h2><div class=lg><span class=sw style="background:#7FB2FF"></span><div><b style="color:#7FB2FF">TALK · 口播全屏</b><br><span class=d2>人居中，头顶空墙放日期、编号、图标；字卡只放头顶两侧，绝不压脸。</span></div></div><div class=lg><span class=sw style="background:#E5673F"></span><div><b style="color:#E5673F">DEPTH · 字在人身后</b><br><span class=d2>人物抠像放最前，背景压暗虚化，大字 / 玻璃卡片夹在背景与人之间。用于开场点名、金句。</span></div></div><div class=lg><span class=sw style="background:#E9B44C"></span><div><b style="color:#E9B44C">LOW · 人在下半屏</b><br><span class=d2>口播窗口下沉；上半屏放图解。</span></div></div><div class=lg><span class=sw style="background:#8FD3B4"></span><div><b style="color:#8FD3B4">PIP · 图解全屏 + 小窗</b><br><span class=d2>口播缩进圆角小窗，图解占满。用于信息量大的界面 / 流程。</span></div></div><div class=lg><span class=sw style="background:#F2EDE4"></span><div><b style="color:#F2EDE4">FULL · 纯动画 / 实拍 B</b><br><span class=d2>人不出现，人声继续。冷开场、转折、金句屏和俯拍桌面镜头用。</span></div></div>
+<h2>全片版式时间线</h2><div class=tl><div style="flex:3;background:#F2EDE4" title="01 FULL"></div><div style="flex:4;background:#F2EDE4" title="02 FULL"></div><div style="flex:3;background:#F2EDE4" title="03 FULL"></div></div><div class=d2>能看到脸 0s · 小窗 0s · 纯动画/实拍 B 10s</div>
+<div class=box><b>拍口播时注意</b><br>· 口播建议竖屏/横屏 4K，人居中，头顶留出放字卡的空墙，背景深色干净。<br>· 要抠像的「字在人身后」镜，头发边缘越清楚越好。<br>· 纯动画 / 实拍 B：#01 #02 #03。</div>
+<h2>逐镜分镜（3 镜）</h2><table><tr><td colspan=2 class=chh>00 · DEMO</td></tr><tr><td class=n>01<br><span class=d2>00:00.00<br>3.0s</span></td>
+<td><div class=strip><figure><img src="st/s01_0.jpg" loading=lazy onclick="v.currentTime=0.36;v.play();scrollTo(0,0)"><figcaption>入场 0.4s</figcaption></figure><figure><img src="st/s01_1.jpg" loading=lazy onclick="v.currentTime=1.14;v.play();scrollTo(0,0)"><figcaption>1/3 1.1s</figcaption></figure><figure><img src="st/s01_2.jpg" loading=lazy onclick="v.currentTime=1.92;v.play();scrollTo(0,0)"><figcaption>2/3 1.9s</figcaption></figure><figure><img src="st/s01_3.jpg" loading=lazy onclick="v.currentTime=2.70;v.play();scrollTo(0,0)"><figcaption>出场前 2.7s</figcaption></figure></div>
+<span class=tag style="border-color:#F2EDE4;color:#F2EDE4">FULL · 纯动画 / 实拍 B</span> <a class=pl href="src/player.html?t=0.00" target=_blank>▶ 从这镜实时播放</a>
+<div class=vo></div><div class=d2>口播 无人声 · 入：fade · 出：cut</div>
+<dl><dt>景别 / 版式</dt><dd></dd>
+<dt>关键帧（镜内秒）</dt><dd><ul></ul></dd>
+<dt>字卡</dt><dd></dd>
+<dt>声音设计</dt><dd></dd>
+<dt>音效打点</dt><dd><span class=d2>无音效，只留配乐 / 人声</span></dd>
+<dt>素材</dt><dd>—</dd>
+<dt>拍摄 / 注意</dt><dd></dd></dl></td></tr><tr><td class=n>02<br><span class=d2>00:03.00<br>4.0s</span></td>
+<td><div class=strip><figure><img src="st/s02_0.jpg" loading=lazy onclick="v.currentTime=3.48;v.play();scrollTo(0,0)"><figcaption>入场 0.5s</figcaption></figure><figure><img src="st/s02_1.jpg" loading=lazy onclick="v.currentTime=4.52;v.play();scrollTo(0,0)"><figcaption>1/3 1.5s</figcaption></figure><figure><img src="st/s02_2.jpg" loading=lazy onclick="v.currentTime=5.56;v.play();scrollTo(0,0)"><figcaption>2/3 2.6s</figcaption></figure><figure><img src="st/s02_3.jpg" loading=lazy onclick="v.currentTime=6.60;v.play();scrollTo(0,0)"><figcaption>出场前 3.6s</figcaption></figure></div>
+<span class=tag style="border-color:#F2EDE4;color:#F2EDE4">FULL · 纯动画 / 实拍 B</span> <a class=pl href="src/player.html?t=3.00" target=_blank>▶ 从这镜实时播放</a>
+<div class=vo></div><div class=d2>口播 无人声 · 入：cut · 出：fade</div>
+<dl><dt>景别 / 版式</dt><dd></dd>
+<dt>关键帧（镜内秒）</dt><dd><ul></ul></dd>
+<dt>字卡</dt><dd></dd>
+<dt>声音设计</dt><dd></dd>
+<dt>音效打点</dt><dd><span class=d2>无音效，只留配乐 / 人声</span></dd>
+<dt>素材</dt><dd>—</dd>
+<dt>拍摄 / 注意</dt><dd></dd></dl></td></tr><tr><td class=n>03<br><span class=d2>00:07.00<br>3.0s</span></td>
+<td><div class=strip><figure><img src="st/s03_0.jpg" loading=lazy onclick="v.currentTime=7.36;v.play();scrollTo(0,0)"><figcaption>入场 0.4s</figcaption></figure><figure><img src="st/s03_1.jpg" loading=lazy onclick="v.currentTime=8.14;v.play();scrollTo(0,0)"><figcaption>1/3 1.1s</figcaption></figure><figure><img src="st/s03_2.jpg" loading=lazy onclick="v.currentTime=8.92;v.play();scrollTo(0,0)"><figcaption>2/3 1.9s</figcaption></figure><figure><img src="st/s03_3.jpg" loading=lazy onclick="v.currentTime=9.70;v.play();scrollTo(0,0)"><figcaption>出场前 2.7s</figcaption></figure></div>
+<span class=tag style="border-color:#F2EDE4;color:#F2EDE4">FULL · 纯动画 / 实拍 B</span> <a class=pl href="src/player.html?t=7.00" target=_blank>▶ 从这镜实时播放</a>
+<div class=vo></div><div class=d2>口播 无人声 · 入：fade · 出：黑场淡出</div>
+<dl><dt>景别 / 版式</dt><dd></dd>
+<dt>关键帧（镜内秒）</dt><dd><ul></ul></dd>
+<dt>字卡</dt><dd></dd>
+<dt>声音设计</dt><dd></dd>
+<dt>音效打点</dt><dd><span class=mono> 0.0s</span> 转场 swoosh → <a href="src/audio/s1464.mp3" target=_blank>s1464</a> <span class=d2>Quick swoosh accent</span></dd>
+<dt>素材</dt><dd>—</dd>
+<dt>拍摄 / 注意</dt><dd></dd></dl></td></tr></table></div>

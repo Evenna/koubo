@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口播</title>
+<style>
+  :root{--bg:#0B0C0F;--fg:#F2EDE4;--dim:rgba(242,237,228,.5);--line:rgba(242,237,228,.12);--acc:#7FB2FF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,"PingFang SC","Noto Sans SC",sans-serif;
+       min-height:100vh;display:flex;align-items:center;justify-content:center;padding:8vh 6vw;position:relative;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;
+    background:radial-gradient(70% 50% at 50% 0%,rgba(127,178,255,.10),transparent 70%)}
+  .w{width:min(920px,100%);position:relative}
+  h1{font-size:14px;font-weight:600;letter-spacing:.22em;color:var(--dim);text-transform:uppercase}
+  .list{margin-top:6vh;border-top:1px solid var(--line)}
+  a.row{display:grid;grid-template-columns:1fr auto auto;gap:24px;align-items:baseline;
+        padding:26px 2px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;
+        transition:opacity .3s ease}
+  a.row:hover{opacity:.62}
+  .t{font-size:22px;font-weight:600}
+  .m{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .arrow{color:var(--dim);font-size:13px}
+  .foot{margin-top:5vh;display:flex;gap:26px;flex-wrap:wrap;font-size:13px;color:var(--dim)}
+  .foot a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+  .foot a:hover{color:var(--fg);border-color:var(--fg)}
+  @media(max-width:560px){a.row{grid-template-columns:1fr auto;gap:10px}.m{display:none}}
+</style>
+</head>
+<body>
+<div class="w">
+  <h1>口播 · 文稿 → 分镜 → 成片</h1>
+
+  <div class="list">
+    <a class="row" href="xiaodou/">
+      <span class="t">小豆 Personal Agent</span>
+      <span class="m">竖版 · 49 镜 · 4:22</span>
+      <span class="arrow">成片 ↗</span>
+    </a>
+    <a class="row" href="fde-talk/">
+      <span class="t">FDE 前线部署工程师</span>
+      <span class="m">横版 · 29 镜 · 2:31</span>
+      <span class="arrow">成片 ↗</span>
+    </a>
+    <a class="row" href="demo/">
+      <span class="t">引擎样片</span>
+      <span class="m">竖版 · 3 镜 · 0:10</span>
+      <span class="arrow">成片 ↗</span>
+    </a>
+  </div>
+
+  <div class="foot">
+    <a href="https://evenna.github.io/koubo-studio/">文稿工作台</a>
+    <a href="skills/koubo-motion-edit/SKILL.md">技能 koubo-motion-edit</a>
+    <a href="https://github.com/Evenna/koubo">GitHub</a>
+  </div>
+</div>
+</body>
+</html>
